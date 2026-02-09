@@ -26,5 +26,9 @@ to create any link, use the format: [](). The square brackets contain the info/t
 
 to create a mail link you simply prepend the href link with 'mailto:'
 
-so for example: `[email@email.com](mailto:email@email.com)` will be displayed as [email@email.com](mailto:email@email.com)
+so for example: `[email@email.com](mailto:email@email.com)` will be displayed as [email@email.com](mailto:email@email.com) and the users email client will automatically open once this link is clicked.
+
+
+
+
 
